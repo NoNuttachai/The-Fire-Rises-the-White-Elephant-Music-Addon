@@ -1,0 +1,12 @@
+music_station = "radio_thai"
+
+music = {
+	song = "sa_udon"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}

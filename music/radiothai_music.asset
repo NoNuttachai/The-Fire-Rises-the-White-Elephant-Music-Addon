@@ -1,0 +1,6 @@
+# MAIN THEME
+music = {
+	name = "sa_udon"
+	file = "sa_udon.ogg"
+	volume = 0.65
+}
