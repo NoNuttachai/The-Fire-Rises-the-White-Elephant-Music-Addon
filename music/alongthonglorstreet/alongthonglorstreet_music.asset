@@ -1,0 +1,70 @@
+music = {
+	name = "bangkok_allergies"
+	file = "bangkok_allergies.ogg"
+	volume = 0.65
+}
+music = {
+	name = "beached_whale"
+	file = "beached_whale.ogg"
+	volume = 0.65
+}
+music = {
+	name = "bye"
+	file = "bye.ogg"
+	volume = 0.65
+}
+music = {
+	name = "car_no_gas"
+	file = "car_no_gas.ogg"
+	volume = 0.65
+}
+music = {
+	name = "cold_war"
+	file = "cold_war.ogg"
+	volume = 0.65
+}
+music = {
+	name = "halleys_comet"
+	file = "halleys_comet.ogg"
+	volume = 0.65
+}
+music = {
+	name = "hello_stranger"
+	file = "hello_stranger.ogg"
+	volume = 0.65
+}
+music = {
+	name = "khu_kham"
+	file = "khu_kham.ogg"
+	volume = 0.65
+}
+music = {
+	name = "koisuru_fortune_cookie"
+	file = "koisuru_fortune_cookie.ogg"
+	volume = 0.65
+}
+music = {
+	name = "lisa_sawadika"
+	file = "lisa_sawadika.ogg"
+	volume = 0.65
+}
+music = {
+	name = "love_tone"
+	file = "love_tone.ogg"
+	volume = 0.65
+}
+music = {
+	name = "my_duty"
+	file = "my_duty.ogg"
+	volume = 0.65
+}
+music = {
+	name = "white_flag"
+	file = "white_flag.ogg"
+	volume = 0.65
+}
+music = {
+	name = "your_heart_for_my_number"
+	file = "your_heart_for_my_number.ogg"
+	volume = 0.65
+}

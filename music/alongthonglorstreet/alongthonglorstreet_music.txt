@@ -1,0 +1,142 @@
+music_station = "twe_along_thonglor_street"
+
+music = {
+	song = "bangkok_allergies"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "beached_whale"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "bye"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "car_no_gas"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "cold_war"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "halleys_comet"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "hello_stranger"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "khu_kham"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "koisuru_fortune_cookie"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "lisa_sawadika"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "love_tone"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "my_duty"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "white_flag"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "your_heart_for_my_number"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
