@@ -2,11 +2,13 @@
  
  #Music
  radio_thai_TITLE: "Radio PLACEHOLDER"
- twe_along_thonglor_street_TITLE: "Along Thonglor Street"
+ 
  
  sa_udon: "Carabao - Sa Udon\n\n\n\n\n\n£GFX_TFR_song_cover_sa_udon\n\n\n\n\n\n\n"
  
  #Along Thonglor Street
+ radio_tfr_twe_along_thonglor_street_TITLE: "Along Thonglor Street"
+ 
  bangkok_allergies: "Pang Nakarin - Bangkok Allergies\n\n\n\n\n\n£GFX_TFR_song_cover_bangkok_allergies\n\n\n\n\n\n\n"
  beached_whale: "GUNGUN - Beached Whale\n\n\n\n\n\n£GFX_TFR_song_cover_beached_whale\n\n\n\n\n\n\n"
  bye: "Jaylerr - Bye\n\n\n\n\n\n£GFX_TFR_song_cover_mashal_phibun_great_grandkid_1\n\n\n\n\n\n\n"
