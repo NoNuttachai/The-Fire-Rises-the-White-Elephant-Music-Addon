@@ -12,7 +12,7 @@ music = {
 	}
 }
 music = {
-	song = "war"
+	song = "laser_war"
 	chance = {
 		factor = 1
 		modifier = {

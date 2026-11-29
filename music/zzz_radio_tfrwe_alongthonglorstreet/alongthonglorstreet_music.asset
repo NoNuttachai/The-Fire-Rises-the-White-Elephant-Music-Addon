@@ -284,7 +284,7 @@ music = {
 	volume = 0.65
 }
 music = {
-	name = "war"
+	name = "laser_war"
 	file = "war.ogg"
 	volume = 0.65
 }
