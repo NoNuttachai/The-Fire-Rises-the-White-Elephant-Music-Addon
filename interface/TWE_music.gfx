@@ -20,72 +20,316 @@ spriteTypes = {
 	#ALONG THONGLOR STREET
 	spriteType = {
 		name = "GFX_TFR_song_cover_bangkok_allergies"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_bangkok_allergies.png"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/bangkok_allergies.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_TFR_song_cover_beached_whale"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_beached_whale.png"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/beached_whale.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_TFR_song_cover_bnk_48_fortune_cookie"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_bnk_48_fortune_cookie.png"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/bnk48-fortune_cookie.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_TFR_song_cover_car_no_gas"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_car_no_gas.png"
-		legacy_lazy_load = no
-	}
-	spriteType = {
-		name = "GFX_TFR_song_cover_cold_war"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_cold_war.png"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/car_no_gas.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_TFR_song_cover_halleys_comet"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_halleys_comet.png"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/halleys_comet.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_TFR_song_cover_hello_stranger_movie"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_hello_stranger_movie.png"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/hello_stranger_movie.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_TFR_song_cover_khu_kham_2013"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_khu_kham_2013.png"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/khu_kham_2013.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_TFR_song_cover_lisa_sawadika"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_lisa_sawadika.png"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/lisa_sawadika.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_TFR_song_cover_mashal_phibun_great_grandkid_1"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_mashal_phibun_great-grandkid-1.png"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/mashal_phibun_great-grandkid-1.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_TFR_song_cover_mashal_phibun_great_grandkid_2"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_mashal_phibun_great-grandkid-2.png"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/mashal_phibun_great-grandkid-2.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_TFR_song_cover_mashal_phibun_great_grandkid_3"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_mashal_phibun_great-grandkid-3.png"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/mashal_phibun_great-grandkid-3.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_TFR_song_cover_white_flag"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_white_flag.png"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/white_flag.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_TFR_song_cover_your_heart_for_my_number"
-		texturefile = "gfx/TFR_album_covers/along_thonglor_street/TFR-WE_your_heart_for_my_number.png"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/your_heart_for_my_number.png"
+		legacy_lazy_load = no
+	}
+	
+	
+	
+	
+	spriteType = {
+		name = "GFX_TFR_song_cover_25hours_beside_you"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/25hours_beside_you.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_25hours_never"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/25hours-never.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_love_of_an_astronaut"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/2011_jupiter_incident.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_atm"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/atm.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_atom_chanakan"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/atom_chanakan.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_bad_boy"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/bad_boy.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_bnk48_kimi_wa_melody"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/bnk48-kimi_wa_melody.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_boys_dont_cry"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/boys_don't_cry.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_canada"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/tattoo_colour_canada.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_cgn48_bingo"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/cgn48-bingo.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_cgn48_chiang_mai_station"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/cgn48-chiang_mai_station.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_clash"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/clash.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_flower_scent"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/flower_scent.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_he_could_1v2_homelander_and_goku_and_win"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/he_could_1v2_homelander_and_goku_and_win.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_hug_in_your_heart"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/hug_in_your_heart.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_hug_me"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/hug_me.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_if_you_really_love_me"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/if_you_really_love_me.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_is_it_raining"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/is_it_raining.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_jarvis_moo_deng"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/jarvis-moo_deng.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_jarvis_orange_juice"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/jarvis-orange_juice.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_kai_kai"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/kai_kai.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_khunsai"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/khunsai.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_kon_mee_sanay"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/kon_mee_sanay.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_labanoon"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/labanoon.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_lalisa"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/lalisa.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_lisa_rockstar"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/lisa_rockstar.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_loen_khuun"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/loen_khuun.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_love_destiny"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/love_destiny.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_love_destiny_2"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/love_destiny_2.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_love_destiny_the_movie"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/love_destiny_the_movie.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_mashal_phibun_great_grandkid_4"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/mashal_phibun_great-grandkid-4.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_my_ambulance"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/my_ambulance.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_pink_elephant"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/pink_elephant.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_president_bangrak_obama"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/president_bangrak_obama.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_rain"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/rain.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_rolling_girl"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/rolling_girl.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_same_page_question_mark"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/same_page_question_mark.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_senbonzakura_thai"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/senbonzakura_thai.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_shoujo_rei"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/shoujo_rei.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_sometimes"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/sometimes.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_sweet_taste"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/sweet_taste.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_tattoo_colour_canada"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/tattoo_colour_canada.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_tattoo_colour_love_at_first_sight"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/tattoo_colour_love_at_first_sight.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_thailand_not_beating_the_ladyboy_allegations"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/thailand_not_beating_the_ladyboy_allegations.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_war"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/war.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_wasan17_before_parting"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/wasan17_before_parting.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_wonder_why"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/wonder_why.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_youngohm"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/youngohm.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFR_song_cover_youngohm_cold_fire"
+		texturefile = "gfx/TFR_album_covers/along_thonglor_street/youngohm-cold_fire.png"
 		legacy_lazy_load = no
 	}
 }

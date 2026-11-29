@@ -1,5 +1,77 @@
 music_station = "radio_tfr_twe_along_thonglor_street"
 
+
+music = {
+	song = "wasnt_thinking_anything"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "war"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "power_of_the_poor"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "heart_of_the_city"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "sunset_in_pattaya"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "bangkok_YOUNGOHM"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "cold_fire"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+
 music = {
 	song = "bye"
 	chance = {
@@ -31,9 +103,28 @@ music = {
 		}
 	}
 }
-
 music = {
-	song = "lisa_sawadika"
+	song = "unexpected"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "hug_in_your_heart"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "my_ambulance"
 	chance = {
 		factor = 1
 		modifier = {
@@ -44,7 +135,220 @@ music = {
 }
 
 music = {
+	song = "aow"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "lalisa"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "lisa_sawadika"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "rockstar"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "pixxie_rain"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "is_it_raining"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "if_you_really_love_me"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "same_page"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "boys_dont_cry"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "sweet_taste"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+
+music = {
+	song = "wonder_why"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "kimi_wa_melody"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
 	song = "koisuru_fortune_cookie"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+
+music = {
+	song = "bingo"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "chiang_mai_station"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+
+music = {
+	song = "shoujo_rei"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "senbonzakura"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "hug_me"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "rolling_girl"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "dont_stop_being_pretty_boys"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "someone_beside_you"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "never"
 	chance = {
 		factor = 1
 		modifier = {
@@ -64,7 +368,59 @@ music = {
 	}
 }
 music = {
-	song = "car_no_gas"
+	song = "khu_kham"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+
+music = {
+	song = "atm"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "ice_love_destiny"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "violette_love_destinyy"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "ink_love_destiny"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+
+music = {
+	song = "keep_smiling"
 	chance = {
 		factor = 1
 		modifier = {
@@ -83,9 +439,8 @@ music = {
 		}
 	}
 }
-
 music = {
-	song = "khu_kham"
+	song = "charming_person"
 	chance = {
 		factor = 1
 		modifier = {
@@ -94,7 +449,6 @@ music = {
 		}
 	}
 }
-
 music = {
 	song = "your_heart_for_my_number"
 	chance = {
@@ -116,7 +470,38 @@ music = {
 	}
 }
 music = {
-	song = "cold_war"
+	song = "sometimes"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+
+music = {
+	song = "love_at_first_sight"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "you_cant_take_love_from_my_heart"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "canada"
 	chance = {
 		factor = 1
 		modifier = {
@@ -138,6 +523,127 @@ music = {
 
 music = {
 	song = "beached_whale"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "flowery_scent"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "before_parting"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "love_of_an_astronaut"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "loen_khuun"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+
+music = {
+	song = "bad_boy"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "khunsai"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "car_no_gas"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "red_juice_orange_juice"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "moo_deng"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "thunder_punch"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "kai_kai"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 1.5
+			tag = SIA
+		}
+	}
+}
+music = {
+	song = "love_song_from_obama"
 	chance = {
 		factor = 1
 		modifier = {

@@ -19,11 +19,6 @@ music = {
 	volume = 0.65
 }
 music = {
-	name = "cold_war"
-	file = "cold_war.ogg"
-	volume = 0.65
-}
-music = {
 	name = "halleys_comet"
 	file = "halleys_comet.ogg"
 	volume = 0.65
@@ -66,5 +61,265 @@ music = {
 music = {
 	name = "your_heart_for_my_number"
 	file = "your_heart_for_my_number.ogg"
+	volume = 0.65
+}
+
+
+
+
+
+music = {
+	name = "aow"
+	file = "aow.ogg"
+	volume = 0.65
+}
+music = {
+	name = "atm"
+	file = "atm.ogg"
+	volume = 0.65
+}
+music = {
+	name = "bangkok_YOUNGOHM"
+	file = "bangkok.ogg"
+	volume = 0.65
+}
+music = {
+	name = "before_parting"
+	file = "before_parting.ogg"
+	volume = 0.65
+}
+music = {
+	name = "bingo"
+	file = "bingo.ogg"
+	volume = 0.65
+}
+music = {
+	name = "boys_dont_cry"
+	file = "boys_dont_cry.ogg"
+	volume = 0.65
+}
+music = {
+	name = "canada"
+	file = "canada.ogg"
+	volume = 0.65
+}
+music = {
+	name = "charming_person"
+	file = "charming_person.ogg"
+	volume = 0.65
+}
+music = {
+	name = "chiang_mai_station"
+	file = "chiang_mai_station.ogg"
+	volume = 0.65
+}
+music = {
+	name = "cold_fire"
+	file = "cold_fire.ogg"
+	volume = 0.65
+}
+music = {
+	name = "dont_stop_being_pretty_boys"
+	file = "dont_stop_being_pretty_boys.ogg"
+	volume = 0.65
+}
+music = {
+	name = "flowery_scent"
+	file = "flowery_scent.ogg"
+	volume = 0.65
+}
+music = {
+	name = "heart_of_the_city"
+	file = "heart_of_the_city.ogg"
+	volume = 0.65
+}
+music = {
+	name = "hug_in_your_heart"
+	file = "hug_in_your_heart.ogg"
+	volume = 0.65
+}
+music = {
+	name = "hug_me"
+	file = "hug_me.ogg"
+	volume = 0.65
+}
+music = {
+	name = "ice_love_destiny"
+	file = "ice_love_destiny.ogg"
+	volume = 0.65
+}
+music = {
+	name = "if_you_really_love_me"
+	file = "if_you_really_love_me.ogg"
+	volume = 0.65
+}
+music = {
+	name = "ink_love_destiny"
+	file = "ink_love_destiny.ogg"
+	volume = 0.65
+}
+music = {
+	name = "is_it_raining"
+	file = "is_it_raining.ogg"
+	volume = 0.65
+}
+music = {
+	name = "kai_kai"
+	file = "kai_kai.ogg"
+	volume = 0.65
+}
+music = {
+	name = "keep_smiling"
+	file = "keep_smiling.ogg"
+	volume = 0.65
+}
+music = {
+	name = "kimi_wa_melody"
+	file = "kimi_wa_melody.ogg"
+	volume = 0.65
+}
+music = {
+	name = "lalisa"
+	file = "lalisa.ogg"
+	volume = 0.65
+}
+music = {
+	name = "loen_khuun"
+	file = "loen_khuun.ogg"
+	volume = 0.65
+}
+music = {
+	name = "love_of_an_astronaut"
+	file = "love_of_an_astronaut.ogg"
+	volume = 0.65
+}
+music = {
+	name = "love_song_from_obama"
+	file = "love_song_from_obama.ogg"
+	volume = 0.65
+}
+music = {
+	name = "moo_deng"
+	file = "moo_deng.ogg"
+	volume = 0.65
+}
+music = {
+	name = "my_ambulance"
+	file = "my_ambulance.ogg"
+	volume = 0.65
+}
+music = {
+	name = "never"
+	file = "never.ogg"
+	volume = 0.65
+}
+music = {
+	name = "power_of_the_poor"
+	file = "power_of_the_poor.ogg"
+	volume = 0.65
+}
+music = {
+	name = "pixxie_rain"
+	file = "rain.ogg"
+	volume = 0.65
+}
+music = {
+	name = "red_juice_orange_juice"
+	file = "red_juice_orange_juice.ogg"
+	volume = 0.65
+}
+music = {
+	name = "rockstar"
+	file = "rockstar.ogg"
+	volume = 0.65
+}
+music = {
+	name = "rolling_girl"
+	file = "rolling_girl.ogg"
+	volume = 0.65
+}
+music = {
+	name = "same_page"
+	file = "same_page.ogg"
+	volume = 0.65
+}
+music = {
+	name = "senbonzakura"
+	file = "senbonzakura.ogg"
+	volume = 0.65
+}
+music = {
+	name = "shoujo_rei"
+	file = "shoujo_rei.ogg"
+	volume = 0.65
+}
+music = {
+	name = "sometimes"
+	file = "sometimes.ogg"
+	volume = 0.65
+}
+music = {
+	name = "sunset_in_pattaya"
+	file = "sunset_in_pattaya.ogg"
+	volume = 0.65
+}
+music = {
+	name = "sweet_taste"
+	file = "sweet_taste.ogg"
+	volume = 0.65
+}
+music = {
+	name = "thunder_punch"
+	file = "thunder_punch.ogg"
+	volume = 0.65
+}
+music = {
+	name = "unexpected"
+	file = "unexpected.ogg"
+	volume = 0.65
+}
+music = {
+	name = "violette_love_destinyy"
+	file = "violette_love_destinyy.ogg"
+	volume = 0.65
+}
+music = {
+	name = "war"
+	file = "war.ogg"
+	volume = 0.65
+}
+music = {
+	name = "wasnt_thinking_anything"
+	file = "wasnt_thinking_anything.ogg"
+	volume = 0.65
+}
+music = {
+	name = "wonder_why"
+	file = "wonder_why.ogg"
+	volume = 0.65
+}
+music = {
+	name = "someone_beside_you"
+	file = "someone_beside_you.ogg"
+	volume = 0.65
+}
+music = {
+	name = "love_at_first_sight"
+	file = "love_at_first_sight.ogg"
+	volume = 0.65
+}
+music = {
+	name = "you_cant_take_love_from_my_heart"
+	file = "you_cant_take_love_from_my_heart.ogg"
+	volume = 0.65
+}
+music = {
+	name = "bad_boy"
+	file = "bad_boy.ogg"
+	volume = 0.65
+}
+music = {
+	name = "khunsai"
+	file = "khunsai.ogg"
 	volume = 0.65
 }
